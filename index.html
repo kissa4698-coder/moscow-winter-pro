@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Moscow Winter Pro™ – Hivatalosnak látszó kamu webshop</title>
+<style>
+:root{--ink:#101827;--red:#e52d36;--gold:#ffcf35;--ice:#eaf4ff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#e8f1fb;color:var(--ink)}
+.demo{background:#ffefb5;color:#5a3900;text-align:center;padding:9px 12px;font-size:12px;font-weight:800;letter-spacing:.04em}
+header{background:linear-gradient(135deg,#101827,#233c5d);color:white;padding:22px 16px 26px;text-align:center}
+.flag{font-size:25px}
+h1{font-size:clamp(28px,8vw,48px);line-height:1;margin:8px 0;text-shadow:2px 3px #000}
+.sub{font-weight:700;color:#d9e8ff}
+.wrap{width:min(100% - 24px,760px);margin:16px auto}
+.panel{background:white;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 6px 20px #12294a18}
+.pill{display:inline-block;background:var(--red);color:white;border-radius:99px;padding:6px 11px;font-size:12px;font-weight:900}
+h2{margin:8px 0 12px;font-size:22px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+.coat{background:linear-gradient(145deg,#dcecff,#a9c5e5);border-radius:14px;min-height:180px;display:grid;place-items:center;font-size:92px}
+.price{font-size:34px;color:#d51f2b;font-weight:1000}
+.old{text-decoration:line-through;color:#7b8490}
+.feature{padding:0;margin:10px 0 0;list-style:none}
+.feature li{margin:7px 0}
+.wheel-area{text-align:center}
+.wheel{width:min(72vw,270px);aspect-ratio:1;border-radius:50%;margin:16px auto 10px;border:9px solid #e8ad16;box-shadow:0 5px 15px #0003;position:relative;background:conic-gradient(#ef3c3c 0 45deg,#ffcf35 45deg 90deg,#2caa70 90deg 135deg,#4288db 135deg 180deg,#ef3c3c 180deg 225deg,#ffcf35 225deg 270deg,#2caa70 270deg 315deg,#4288db 315deg)}
+.wheel:after{content:"MOSCOW\\A WINTER";white-space:pre;position:absolute;inset:30%;border-radius:50%;background:#fff;color:#15243a;display:grid;place-items:center;text-align:center;font-size:12px;font-weight:1000;border:4px solid #e8ad16}
+.pointer{font-size:30px;line-height:1}
+button{border:0;border-radius:12px;background:var(--red);color:white;padding:13px 18px;font-size:16px;font-weight:900;cursor:pointer;width:100%;box-shadow:0 4px 0 #9c1720}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #9c1720}
+button.secondary{background:#14253d;box-shadow:0 4px 0 #081321}
+.win{display:none;margin:14px 0 0;padding:14px;border:2px dashed #e2a900;background:#fff7d9;border-radius:12px;font-weight:800}
+.timer{font-size:30px;font-weight:1000;color:#d51f2b;font-variant-numeric:tabular-nums}
+.products{display:grid;grid-template-columns:1fr;gap:12px}
+.product{border:1px solid #dce5ef;border-radius:14px;padding:14px}
+.product .emoji{font-size:44px}
+.product h3{margin:4px 0}
+.note{font-size:12px;color:#5b6573;line-height:1.45}
+footer{text-align:center;color:#697586;padding:20px;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#07101dcc;z-index:5;align-items:center;justify-content:center;padding:18px}
+.dialog{background:white;border-radius:18px;padding:22px;max-width:420px;width:100%;text-align:center;box-shadow:0 20px 70px #0006}
+.dialog h2{font-size:24px}
+.dialog .bigprice{font-size:36px;font-weight:1000;color:#d51f2b}
+.dialog-actions{display:grid;gap:10px;margin-top:18px}
+.successmark{font-size:76px;color:#19a45b;line-height:1}
+@media(min-width:600px){.products{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr 1fr}.wrap{margin-top:24px}}
+</style>
+</head>
+<body>
+<div class="demo">⚠️ PARÓDIA-WEBSHOP • NINCS VALÓDI TERMÉK, RENDELÉS VAGY FIZETÉS</div>
+<header>
+  <div class="flag">🇩🇪 × ❄️</div>
+  <h1>MOSCOW WINTER PRO™</h1>
+  <div class="sub">Prémium német gyártás • Moszkva telére tervezve</div>
+</header>
+<main class="wrap">
+  <section class="panel hero">
+    <div class="coat" aria-label="Kabát illusztráció">🧥</div>
+    <div>
+      <span class="pill">SZUPER KARÁCSONYI AKCIÓ</span>
+      <h2>A kabát, ami két ugrással nyári ruhává változik!</h2>
+      <div class="price">42 000 Ft</div>
+      <div class="old">60 000 Ft / 2 darab</div>
+      <ul class="feature">
+        <li>❄️ Kifejezetten moszkvai télre</li>
+        <li>🕺 Két ugrásos nyári átalakulás</li>
+        <li>🎨 Több színben kapható</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel wheel-area">
+    <span class="pill">MINDEN PÖRGETÉS NYER</span>
+    <h2>🎡 Pörgesd meg a szerencsekereket!</h2>
+    <div class="pointer">▼</div>
+    <div class="wheel" id="wheel"></div>
+    <button id="spin">PÖRGETÉS – INGYEN!</button>
+    <div class="win" id="win">🎉 Váó! Minden 100 000. ember nyer! 🎉<br><br>
+      A nyereményed: <strong>3 kabát mindössze 2000 Ft-ért!</strong>
+    </div>
+    <p class="note">A szerencsekerék minden alkalommal nyereményt mutat. Ez a poén része – nem valódi nyereményjáték.</p>
+  </section>
+
+  <section class="panel" style="text-align:center">
+    <h2>⏳ Az ajánlatod ennyi ideig él:</h2>
+    <div class="timer" id="timer">30:00</div>
+    <p class="note">Siess! A visszaszámláló a böngésző megnyitásától indul.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Válaszd ki a kedvencedet!</h2>
+    <div class="products">
+      <article class="product"><div class="emoji">🧥</div><h3>Fekete prémium</h3><p>42 000 Ft</p><button class="buy">MEGVESZEM</button></article>
+      <article class="product"><div class="emoji">🧥</div><h3>Hófehér deluxe</h3><p>42 000 Ft</p><button class="buy">MEGVESZEM</button></article>
+      <article class="product"><div class="emoji">🧥</div><h3>Piros turbo edition</h3><p>42 000 Ft</p><button class="buy">MEGVESZEM</button></article>
+    </div>
+  </section>
+  <p class="note" style="text-align:center">A weboldal kizárólag humoros bemutató. Nem gyűjt adatot, nem kér bankkártyaadatot, és nem indít fizetést.</p>
+</main>
+<footer>MOSCOW WINTER PRO™ • A két ugrásos divatforradalom</footer>
+
+<div class="modal" id="confirm" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="dialog">
+    <h2 id="confirmTitle">Biztosan meg szeretnéd venni?</h2>
+    <div class="bigprice">100 000 Ft</div>
+    <p>Ennyibe kerül a rendelés. (Nyugi, ez csak a paródia része.)</p>
+    <div class="dialog-actions">
+      <button id="confirmBuy">IGEN, MEGVESZEM</button>
+      <button class="secondary" id="cancel">MÉGSE</button>
+    </div>
+  </div>
+</div>
+<div class="modal" id="success" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+  <div class="dialog">
+    <div class="successmark">✓</div>
+    <h2 id="successTitle">Fizetés sikeres!</h2>
+    <p>Gratulálunk! A rendelésed feldolgozása megkezdődött.</p>
+    <p class="note"><strong>Csak vicc:</strong> nem történt fizetés, és nem jött létre valódi rendelés.</p>
+    <button id="closeSuccess">KIRÁLY!</button>
+  </div>
+</div>
+<script>
+const spin=document.getElementById('spin'), wheel=document.getElementById('wheel'), win=document.getElementById('win');
+spin.addEventListener('click',()=>{
+  spin.disabled=true; spin.textContent='PÖRÖG...';
+  const turns=1440+Math.floor(Math.random()*720);
+  wheel.style.transition='transform 2.4s cubic-bezier(.12,.75,.15,1)';
+  wheel.style.transform=`rotate(${turns}deg)`;
+  setTimeout(()=>{win.style.display='block';spin.disabled=false;spin.textContent='ÚJRA PÖRGETEM!';},2450);
+});
+let remaining=30*60;
+const timer=document.getElementById('timer');
+function tick(){
+  const m=String(Math.floor(remaining/60)).padStart(2,'0');
+  const s=String(remaining%60).padStart(2,'0');
+  timer.textContent=`${m}:${s}`;
+  if(remaining>0) remaining--;
+  else timer.textContent='LEJÁRT!';
+}
+tick(); setInterval(tick,1000);
+const confirmModal=document.getElementById('confirm'), successModal=document.getElementById('success');
+document.querySelectorAll('.buy').forEach(b=>b.addEventListener('click',()=>confirmModal.style.display='flex'));
+document.getElementById('cancel').onclick=()=>confirmModal.style.display='none';
+document.getElementById('confirmBuy').onclick=()=>{
+  confirmModal.style.display='none'; successModal.style.display='flex';
+};
+document.getElementById('closeSuccess').onclick=()=>successModal.style.display='none';
+</script>
+</body>
+</html>
